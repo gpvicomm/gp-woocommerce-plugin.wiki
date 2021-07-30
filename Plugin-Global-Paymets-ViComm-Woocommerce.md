@@ -83,25 +83,25 @@ By enabling our plugin in the WooCommerce admin, we will have some options to co
 
 The options to configure are the following:
 
-* **Staging Environment:** When enabled, the plugin will point to the  staging server.
+ **Staging Environment:** When enabled, the plugin will point to the  staging server.
 
-* **Enable LinkToPay:** If selected, LinkToPay(Bank transfer, cash) can be used to pay.
+ **Enable LinkToPay:** If selected, LinkToPay(Bank transfer, cash) can be used to pay.
 
-* **Title:** This option configures the text that the customer will see in the checkout window next to the Global Payments ViComm logo.
+ **Title:** This option configures the text that the customer will see in the checkout window next to the Global Payments ViComm logo.
 
-* **Customer Message:** This option configures the message that the customer will see in the checkout window when they select Global Payments ViComm as the payment method.
+ **Customer Message:** This option configures the message that the customer will see in the checkout window when they select Global Payments ViComm as the payment method.
 
-* **Checkout Language:** This option selects the language that will be displayed in the checkout window. The available options are Spanish, Portuguese and English (by default).
+ **Checkout Language:** This option selects the language that will be displayed in the checkout window. The available options are Spanish, Portuguese and English (by default).
 
-* **Installments Type:** Select the installments type that will be enabled on the payment screen (Only on card payment).
+ **Installments Type:** Select the installments type that will be enabled on the payment screen (Only on card payment).
 
-* **App Code Client:** Unique identifier in Global Payments ViComm.
+ **App Code Client:** Unique identifier in Global Payments ViComm.
 
-* **App Key Client:** Key used to encrypt communication with Global Payments ViComm.
+ **App Key Client:** Key used to encrypt communication with Global Payments ViComm.
 
-* **App Code Server:** Unique identifier on the Global Payments ViComm server.
+ **App Code Server:** Unique identifier on the Global Payments ViComm server.
 
-* **App Key Server:** Key used for communication with the Global Payments ViComm server.
+ **App Key Server:** Key used for communication with the Global Payments ViComm server.
 
 ## 5.- Selecting the Plugin in the Store Checkout
 When we have all our plugin activated and configured in WooCommerce, we will see it available to be selected by customers on the Checkout page of our store.
