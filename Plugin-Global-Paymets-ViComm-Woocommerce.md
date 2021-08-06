@@ -1,127 +1,122 @@
 # Global Payments ViComm Gateway Plugin for WooCommerce
-This is a Wordpress plugin prepared to work as a payment gateway for another plugin called WooCommerce.
+Este es un plugin de Wordpress preparado para funcionar como pasarela de pago para otro plugin llamado WooCommerce.
 
-## 1.- Prerequisites
-### 1.1.- XAMPP, LAMPP, MAMPP, Bitnami or any PHP development environment
+## 1.- Prerrequisitos
+### 1.1.- XAMPP, LAMPP, MAMPP, Bitnami o cualquier entorno de desarrollo PHP
 - XAMPP: https://www.apachefriends.org/download.html
 - LAMPP: https://www.apachefriends.org/download.html
 - MAMPP: https://www.mamp.info/en/mac/
 - Bitnami: https://bitnami.com/stack/wordpress
 
 ### 1.2.- Wordpress
-If you already install the Bitnami option, this step can be omitted.
+Si ya instaló la opción Bitnami, este paso se puede omitir.
 
-The documentation necessary to install and configure Wordpress is at the following link:
+La documentación necesaria para instalar y configurar Wordpress se encuentra en el siguiente enlace:
 
 https://wordpress.org/support/article/how-to-install-wordpress/
 
-All the minimum requirements (PHP and MySQL) must be fulfilled so that the developed plugin can work correctly.
+Se deben cumplir todos los requisitos mínimos (PHP y MySQL) para que el plugin desarrollado funcione correctamente.
 
 ### 1.3.- WooCommerce
-The documentation needed to install WooCommerce is at the following link:
+La documentación necesaria para instalar WooCommerce se encuentra en el siguiente enlace:
 
 https://docs.woocommerce.com/document/installing-uninstalling-woocommerce/
 
-There you will also find information necessary for troubleshooting related to the installation.
+Allí también encontrará la información necesaria para solucionar problemas relacionados con la instalación.
 
 ### 1.4.- WooCommerce Admin
-The documentation needed to install WooCommerce is at the following link:
+La documentación necesaria para instalar WooCommerce se encuentra en el siguiente enlace:
 
 https://wordpress.org/plugins/woocommerce-admin/
 
-There you will also find information necessary for troubleshooting related to the installation.
+Allí también encontrará la información necesaria para solucionar problemas relacionados con la instalación.
 
-## 2.- Git Repository
+## 2.- Repositorio de Git
 
-You can download the current stable release from: https://github.com/gpvicomm/gp-woocommerce-plugin/releases
+Puede descargar la versión estable actual desde: [https://github.com/gpvicomm/gp-woocommerce-plugin/releases](https://github.com/gpvicomm/gp-woocommerce-plugin/releases)
 
-## 3.- Plugin Installation
-The development works like a Wordpress plugin that connects to another Wordpress plugin, WooCommerce.
+## 3.- Instalación del Plugin
+El desarrollo funciona como un complemento de Wordpress que se conecta a otro complemento de Wordpress, WooCommerce.
 
-So when it is installed and activated, WooCommerce and Wordpress hooks and actions are used.
+Entonces, cuando está instalado y activado, se utilizan los hooks y actions de WooCommerce y Wordpress.
 
-### 3.1 Installation and Activation Through Wordpress Admin
-When we have the project compressed in .zip format, we proceed to the installation through Wordpress Admin.
+### 3.1 Instalación y Activación a Través del Wordpress Admin
+Cuando tengamos el proyecto comprimido en formato .zip, procedemos a la instalación a través de Wordpress Admin.
 
-1. The first step will be to login into Wordpress Admin as administrator.
+1. El primer paso será iniciar sesión en Wordpress Admin como administrador.
 
-2. Being in the main screen of the admin we click on the Plugins tab.
+2. Estando en la pantalla principal del administrador hacemos clic en la pestaña Plugins.
 
-3. Within the Plugins screen we click on Add New.
+3. Dentro de la pantalla de Plugins hacemos clic en Agregar nuevo.
 
-4. Within the Add Plugins screen we click on Upload Plugin.
+4. Dentro de la pantalla Agregar Plugins, hacemos clic en Cargar Plugin.
 
-5. The option to upload our plugin in .zip format will be displayed. We upload it and click on the Install Now button.
+5. Se mostrará la opción de cargar nuestro plugin en formato .zip. Lo subimos y hacemos clic en el botón Instalar ahora.
 
-6. We will be redirected to the plugin installation screen. We wait to get the message Plugin installed successfully and click on the Activate Plugin button.
+6. Seremos redirigidos a la pantalla de instalación del plugin. Esperamos que el mensaje "Plugin se ha instalado correctamente" y hacemos clic en el botón Activar plugin.
 
-7. We will be redirected to the Plugins screen where we will see our plugin installed and activated.
+7.Seremos redirigidos a la pantalla de Plugins dónde veremos nuestro plugin instalado y activado.
 
-### 3.2.- Languages
-The language of the plugin is dynamically selected according to the language that is configured in Wordpress. The languages that are available are:
-- Spanish
-- Spanish MX
-- Spanish CO
-- Spanish PE
-- Spanish EC
-- Spanish LA
-- Portuguese
-- Portuguese BR
+### 3.2.- Idiomas
+El idioma del plugin se selecciona dinámicamente de acuerdo con el idioma configurado en Wordpress. Los idiomas disponibles son:
+- Español
+- Español MX
+- Inglés (Default)
 
-## 4. Activation and Configuration of the Plugin in WooCommerce
-After having installed our plugin in Wordpress we must proceed to configure it in the WooCommerce admin.
+## 4. Activación y Configuración del Complemento en WooCommerce
+Luego de haber instalado nuestro plugin en Wordpress debemos proceder a configurarlo en el administrador de WooCommerce.
 
-This is found in the WooCommerce tab of the main WordPress admin. Then we click on the Settings option and later on the Payments tab.
+Esto se encuentra en la pestaña WooCommerce del administrador principal de WordPress. Luego hacemos clic en la opción Configuración y luego en la pestaña Pagos.
 
 ### 4.1 Payment Gateway Activation
-To activate our payment gateway within WooCommerce we need to be within **WooCommerce -> Settings -> Payments** and we will see our plugin installed and detected.
+Para activar nuestra pasarela de pago dentro de WooCommerce debemos estar dentro de **WooCommerce -> Configuración -> Pagos** y veremos nuestro complemento detectado e instalado.
 
-To enable it we must activate the Enabled button. This enablement is different from that of Wordpress which we did previously.
+Para habilitarlo debemos activar el botón Habilitado. Esta habilitación es diferente a la de Wordpress que hicimos anteriormente.
 
-### 4.2 Gateway Settings in WooCommerce Admin
-By enabling our plugin in the WooCommerce admin, we will have some options to configure. To do this we click on the Manage button that will appear on the side of our plugin.
+### 4.2 Configuración de la Pasarela en el WooCommerce Admin
+Al habilitar nuestro plugin en el administrador de WooCommerce, tendremos algunas opciones para configurar. Para ello hacemos clic en el botón Gestionar que aparecerá al costado de nuestro plugin.
 
-The options to configure are the following:
+Las opciones a configurar son las siguientes:
 
- **Staging Environment:** When enabled, the plugin will point to the  staging server.
+- **Entorno de pruebas:** Cuando está habilitado, el plugin apuntará al servidor de pruebas de Global Payments ViComm.
 
- **Enable LinkToPay:** If selected, LinkToPay(Bank transfer, cash) can be used to pay.
+- **Habilitar LinkToPay:** Si se selecciona, LinkToPay (transferencia bancaria, efectivo) se puede utilizar para pagar.
 
- **Title:** This option configures the text that the customer will see in the checkout window next to the Global Payments ViComm logo.
+- **Título:** Esta opción configura el texto que verá el cliente en la ventana de pago junto al logo de Global Payments ViComm.
 
- **Customer Message:** This option configures the message that the customer will see in the checkout window when they select Global Payments ViComm as the payment method.
+- **Mensaje del cliente:** Esta opción configura el mensaje que verá el cliente en la ventana de pago cuando seleccione Global Payments ViComm como método de pago.
 
- **Checkout Language:** This option selects the language that will be displayed in the checkout window. The available options are Spanish, Portuguese and English (by default).
+- **Idioma de pago:** Esta opción selecciona el idioma que se mostrará en la ventana de pago. Las opciones disponibles son español, portugués e inglés (por defecto).
 
- **Installments Type:** Select the installments type that will be enabled on the payment screen (Only on card payment).
+- **Tipo de cuotas:** Seleccione el tipo de cuotas que se habilitarán en la pantalla de pago (Solo en pago con tarjeta).
 
- **App Code Client:** Unique identifier in Global Payments ViComm.
+- **App Code Client:** Identificador único en Global Payments ViComm.
 
- **App Key Client:** Key used to encrypt communication with Global Payments ViComm.
+- **App Key Client:** Clave utilizada para cifrar la comunicación con Global Payments ViComm.
 
- **App Code Server:** Unique identifier on the Global Payments ViComm server.
+- **App Code Server:** Identificador único en el servidor Global Payments ViComm.
 
- **App Key Server:** Key used for communication with the Global Payments ViComm server.
+- **App Key Server:** Clave utilizada para la comunicación con el servidor Global Payments ViComm.
 
-## 5.- Selecting the Plugin in the Store Checkout
-When we have all our plugin activated and configured in WooCommerce, we will see it available to be selected by customers on the Checkout page of our store.
+## 5.- Seleccionar el Plugin en el Checkout de la Tienda
+Cuando tengamos nuestro plugin activado y configurado en WooCommerce, lo veremos disponible para ser seleccionado por los clientes en la página de Checkout de nuestra tienda.
 
-Just select it, fill in the Billing Details and click on the Place Order button.
+Simplemente selecciónelo, complete los Detalles de facturación y haga clic en el botón Realizar pedido.
 
-By clicking we will arrive at the Order-Pay or Pay For Order window in which we will see a summary of our order. The Purchase button will be displayed which will open the payment checkout.
+Al hacer clic llegaremos a la ventana Order-Pay o Pay For Order en la que veremos un resumen de nuestro pedido. Se mostrará el botón Pagar con Tarjeta y/o Pagar con Efectivo/Transferencia Bancaria, que abrirá el proceso de pago.
 
-## 6. Process to make a Refund
-The refund process will start in the main Wordpress admin window.
+## 6.Proceso para Hacer un Reembolso
+El proceso de reembolso comenzará en la ventana principal de administración de Wordpress.
 
-We select the WooCommerce tab and click on the Orders option.
+Seleccionamos la pestaña WooCommerce y hacemos clic en la opción Pedidos.
 
-We select the order that we want to refund and the Edit Order window will open.
+Seleccionamos el pedido que queremos reembolsar y se abrirá la ventana Editar pedido.
 
-In the item detail we will find the **Refund** button, we click and the refund options will be displayed.
+En el detalle del artículo encontraremos el botón **Reembolso**, hacemos clic y se mostrarán las opciones de reembolso.
 
-We type the amount to be reimbursed and click the **Refund via Global Payments ViComm** button. The status within WooCommerce will change and so will the status on the gateway.
+Tecleamos la cantidad a reembolsar y hacemos clic en el botón **Reembolso vía Global Payments ViComm**. El estado dentro de WooCommerce cambiará y también lo hará el estado en la puerta de enlace.
 
-## 7. Webhook Configuration
-The plugin includes the functionality of a webhook to receive the transaction updates that are made. This webhook receives transaction notifications and updates them in the WooCommerce admin and database.
+## 7. Configuración del Webhook
+El complemento incluye la funcionalidad de un webhook para recibir las actualizaciones de transacciones que se realizan. Este webhook recibe notificaciones de transacciones y las actualiza en el administrador y la base de datos de WooCommerce.
 
-To configure it, the merchant must provide its **Global Payments ViComm** commercial advisor with the address where the webhook is installed, it will be in the following format: https://{{URL-COMMERCE}}/wp-json/gpvicomm/webhook/v1/params.
+Para configurarlo, el comercio debe proporcionar a su asesor comercial de **Global Payments ViComm** la dirección donde está instalado el webhook, la url estará en el siguiente formato: https://{{URL-COMMERCE}}/wp-json/gpvicomm/webhook/v1/params.
