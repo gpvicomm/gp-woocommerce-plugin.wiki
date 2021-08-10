@@ -78,25 +78,25 @@ Al habilitar nuestro plugin en el administrador de WooCommerce, tendremos alguna
 
 Las opciones a configurar son las siguientes:
 
-- **Entorno de pruebas:** Cuando está habilitado, el plugin apuntará al servidor de pruebas de Global Payments ViComm.
+**Entorno de pruebas:** Cuando está habilitado, el plugin apuntará al servidor de pruebas de Global Payments ViComm.
 
-- **Habilitar LinkToPay:** Si se selecciona, LinkToPay (transferencia bancaria, efectivo) se puede utilizar para pagar.
+**Habilitar LinkToPay:** Si se selecciona, LinkToPay (transferencia bancaria, efectivo) se puede utilizar para pagar.
 
-- **Título:** Esta opción configura el texto que verá el cliente en la ventana de pago junto al logo de Global Payments ViComm.
+**Título:** Esta opción configura el texto que verá el cliente en la ventana de pago junto al logo de Global Payments ViComm.
 
-- **Mensaje del cliente:** Esta opción configura el mensaje que verá el cliente en la ventana de pago cuando seleccione Global Payments ViComm como método de pago.
+**Mensaje del cliente:** Esta opción configura el mensaje que verá el cliente en la ventana de pago cuando seleccione Global Payments ViComm como método de pago.
 
-- **Idioma de pago:** Esta opción selecciona el idioma que se mostrará en la ventana de pago. Las opciones disponibles son español, portugués e inglés (por defecto).
+**Idioma de pago:** Esta opción selecciona el idioma que se mostrará en la ventana de pago. Las opciones disponibles son español, portugués e inglés (por defecto).
 
-- **Tipo de cuotas:** Seleccione el tipo de cuotas que se habilitarán en la pantalla de pago (Solo en pago con tarjeta).
+**Tipo de cuotas:** Seleccione el tipo de cuotas que se habilitarán en la pantalla de pago (Solo en pago con tarjeta).
 
-- **App Code Client:** Identificador único en Global Payments ViComm.
+**App Code Client:** Identificador único en Global Payments ViComm.
 
-- **App Key Client:** Clave utilizada para cifrar la comunicación con Global Payments ViComm.
+**App Key Client:** Clave utilizada para cifrar la comunicación con Global Payments ViComm.
 
-- **App Code Server:** Identificador único en el servidor Global Payments ViComm.
+**App Code Server:** Identificador único en el servidor Global Payments ViComm.
 
-- **App Key Server:** Clave utilizada para la comunicación con el servidor Global Payments ViComm.
+**App Key Server:** Clave utilizada para la comunicación con el servidor Global Payments ViComm.
 
 ## 5.- Seleccionar el Plugin en el Checkout de la Tienda
 Cuando tengamos nuestro plugin activado y configurado en WooCommerce, lo veremos disponible para ser seleccionado por los clientes en la página de Checkout de nuestra tienda.
